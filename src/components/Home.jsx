@@ -12,11 +12,13 @@ const Home = () => {
     const options = {
 
       strings: [
-        "I am Ankush Gupta",
-        "web developer",
-        "coder"
+        "I Am Ankush Gupta",
+        "Web developer",
+        "React Developer",
+        "Full Stack Developer",
+        "Software Engineer"
       ],
-      typeSpeed: 45,
+      typeSpeed: 25,
       backSpeed: 25,
       loop: true,
 
@@ -34,7 +36,7 @@ const Home = () => {
 
   return (
     <>
-      <div className="container home" id="home">
+      <div className="container home" id="home" col-sm-6>
 
         <div className="left" data-aos="fade-right" data-aos-duration="500">
           <h2 ref={typedRef}></h2>

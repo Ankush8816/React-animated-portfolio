@@ -12,7 +12,7 @@ const Experience = () => {
                 data-aos="zoom-in" data-aos-duration="1000"
               >
                   <div className="left img p-2">
-                    <img src={`assets/${data.imageSrc}`} alt="image not found" />
+                    <img src={`assets/${data.imageSrc}`} alt="image not found" style={{width:"100px"}} />
                   </div>
 
                   <div className="right p-2 ">

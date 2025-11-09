@@ -8,7 +8,7 @@ const Navbar = () => {
                 <div className='right p-2'>
 
                     <a href="#home" className='nav-items'>Home</a>
-                    
+
                     <a href="#experience" className='nav-items'>Experience</a>
                     <a href="#projects" className='nav-items'>Projects</a>
                     <a href="#skills" className='nav-items'>Skills</a>

@@ -17,19 +17,19 @@ const Contact = () => {
       <div className='container contact' id='contact'>
         <h3 className='text-center m-2 p-2'>Contact Me</h3>
         <div className="contact-icons">
-          <a href="#" className="items">
+          <a href="https://www.instagram.com/anku_sh_8816/" className="items">
             < FaInstagram className='icon'/>
           </a>
           <a href="#" className="items">
             < FaFacebook className='icon' />
           </a>
 
-          <a href="#" className="items">
+          <a href="https://www.linkedin.com/in/ankushgupta8816/" className="items">
             < FaLinkedin className='icon' />
           </a>
           <a href="mailto:ankushar143@gmail.com" className="items">< IoIosMail className='icon' />
           </a>
-          <a href="#" className="items">< FaGithub className='icon' />
+          <a href="https://github.com/Ankush8816" className="items">< FaGithub className='icon' />
           </a>
         </div>
       </div>

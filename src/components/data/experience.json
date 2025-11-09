@@ -1,41 +1,29 @@
 [
   {
     "id": 1,
-    "role": "Senior Software Development Engineer SDE - II",
-    "organisation": "Google",
-    "startDate": "Sept, 2023",
+    "role": "Project Engineer",
+    "organisation": "Wipro",
+    "startDate": "March, 2023",
     "endDate": "Present",
-    "location": "CA, United State",
+    "location": "Greater Noida, IN",
     "experiences": [
-      "Worked on Google Gmail",
-      "Worked with the Google Bard Team"
+      "Working as a React Developer",
+      "Working for high performance projects using React.js and Redux."
     ],
-    "imageSrc": "company/google.png"
+    "imageSrc": "company/wipro.png"
   },
   {
     "id": 2,
-    "role": "Software Development Engineer SDE - I",
-    "organisation": "Mirosoft",
-    "startDate": "Aug, 2022",
-    "endDate": "Aug, 2023",
-    "location": "London, UK",
+    "role": "Drupal Content Loader",
+    "organisation": "Wipro",
+    "startDate": "Apr, 2022",
+    "endDate": "Feb, 2023",
+    "location": "Gurgaon, IN",
     "experiences": [
-      "Worked on Windows 10 terminal",
-      "Worked on Window 11 Upcoming features"
+      "Worked as a content loader for drupal framework",
+      "Configuring content types, views, blocks and taxonomies to create custom and user-friendly structure."
     ],
-    "imageSrc": "company/microsoft.png"
-  },
-  {
-    "id": 3,
-    "role": "Software Development Engineer - Intern",
-    "organisation": "Netflix",
-    "startDate": "Apr, 2021",
-    "endDate": "Jun, 2022",
-    "location": "Bengluru, India",
-    "experiences": [
-      "Worked on Nextflix payment system",
-      "Helped to create UI for video player"
-    ],
-    "imageSrc": "company/netflix.png"
+    "imageSrc": "company/wipro.png"
   }
+  
 ]
