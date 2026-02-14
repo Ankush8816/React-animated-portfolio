@@ -3,21 +3,17 @@ body{
   color: white;
 }
 /* Navbar */
-a{
+/* a{
   color: white;
   text-decoration: none;
   
 }
 
-
 .nav-bar{
   display: flex;
   justify-content: space-between;
   text-align: center;
-  
-  
 }
-
 
 .nav-bar .nav-items{
   padding: 10px;
@@ -28,7 +24,27 @@ a{
 .nav-bar .nav-items:hover{
   border-bottom: 2px solid rgb(220, 220, 220);
 
+} */
+
+
+.navbar-brand, .nav-items a{
+  color: white;
+  padding: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  
 }
+a.navbar-brand:hover{
+ border-bottom: 2px solid rgb(242, 243, 182);
+  color: rgb(242, 243, 182)
+}
+
+.nav-items a:hover{
+  border-bottom: 2px solid rgb(242, 243, 182);
+  color: rgb(242, 243, 182)
+}
+
+
 
 /* Home page */
 
@@ -165,4 +181,40 @@ border-radius: 10px;
 .icon{
   height: 40px;
   width: 40px;
+  color: white;
+}
+
+
+
+
+@media (max-width:500px) {
+  .container .home{
+  display: block;
+  justify-content:center; 
+  align-items: center;
+  height: 50vh;
+}
+
+.home .left{
+  width: auto;
+}
+
+.exp{
+  width: auto;
+}
+.container .skills{
+  width: auto;
+}
+.skills .items{
+  width: auto;
+}
+.navbar-toggler{
+  border-color: white; /* optional - white border */
+  
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
 }

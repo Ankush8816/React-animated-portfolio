@@ -36,7 +36,7 @@ const Home = () => {
 
   return (
     <>
-      <div className="container home" id="home" col-sm-6>
+      <div className="container home" id="home">
 
         <div className="left" data-aos="fade-right" data-aos-duration="500">
           <h2 ref={typedRef}></h2>
